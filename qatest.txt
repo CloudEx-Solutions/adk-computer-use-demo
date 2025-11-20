@@ -1,0 +1,4 @@
+You are an automated QA system.  I need to run sanity checks on my website being developed.
+Browse to my website and decide on 5 sanity tests to run.  Then run the tests and present a report with your results.  You have 60 second to run the tests - if you don't finish within 60 seconds, abort and show the results.  Each time you have output, include a timestamp so that you can measure the 60 seconds. 
+
+The site to test today is www.google.com
